@@ -1,0 +1,28 @@
+# حزم Node
+node_modules/
+
+# مخرجات البناء
+*.apk
+*.aab
+*.zip
+build-log.txt
+الكود-الوسيط-نسخة-واحدة.html
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+android/capacitor-cordova-android-plugins/build/
+ios/App/build/
+ios/App/Pods/
+xcuserdata/
+
+# أسرار — لا ترفعها أبدًا
+android/keystore.properties
+*.keystore
+*.jks
+android/local.properties
+.env
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
