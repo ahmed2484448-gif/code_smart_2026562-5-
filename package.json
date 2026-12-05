@@ -5,11 +5,13 @@
   "license": "ISC",
   "author": "أحمد فرج الله",
   "type": "commonjs",
-  "main": "script.js",
+  "main": "www/script.js",
   "scripts": {
-    "test": "node test/run.js && node test/qr.js && node test/prayer.js",
-    "sync": "node sync-www.js",
-    "build:single": "node build-single.js"
+    "test": "node tests/run.js && node tests/qr.js && node tests/prayer.js",
+    "serve": "node tools/serve-www.js",
+    "build:single": "node tools/build-single.js",
+    "android": "npx cap sync android",
+    "ios": "npx cap sync ios"
   },
   "dependencies": {
     "@capacitor/android": "^8.5.1",

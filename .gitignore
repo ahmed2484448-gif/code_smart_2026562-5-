@@ -1,7 +1,8 @@
 # حزم Node
 node_modules/
 
-# مخرجات البناء
+# مخرجات البناء (كلها تُبنى داخل dist/)
+dist/
 *.apk
 *.aab
 *.zip
